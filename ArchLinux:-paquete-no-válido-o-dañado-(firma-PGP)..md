@@ -2,7 +2,7 @@
 # ArchLinux: paquete no válido o dañado (firma PGP).
 
 Ejecutar lo siguiente:
-```shell
+```Shell
 $ sudo pacman -Syy
 $ sudo pacman-key --refresh-keys
 $ sudo pacman-key --populate archlinux
